@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بسمة جمعة | مبرمجة ويب احترافية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Profile.css">
+
+</head>
+<body>
+    <!-- الهيدر والناڤبار -->
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="logo"><span data-lang="ar">ب</span><span data-lang="en">B</span>سمة جمعة</a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#home" data-lang="ar">الرئيسية</a><span data-lang="en">Home</span></li>
+                    <li><a href="#about" data-lang="ar">نبذة عني</a><span data-lang="en">About</span></li>
+                    <li><a href="#portfolio" data-lang="ar">معرض الأعمال</a><span data-lang="en">Portfolio</span></li>
+                    <li><a href="#skills" data-lang="ar">المهارات</a><span data-lang="en">Skills</span></li>
+                    <li><a href="#clients" data-lang="ar">العملاء</a><span data-lang="en">Clients</span></li>
+                    <li><a href="#contact" data-lang="ar">التواصل</a><span data-lang="en">Contact</span></li>
+                </ul>
+                <div class="controls">
+                    <button class="lang-toggle" id="langToggle">
+                        <span data-lang="ar">EN</span><span data-lang="en">AR</span>
+                    </button>
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <div class="profile-intro">
+                <div class="profile-text">
+                    <h1 data-lang="ar">مرحبًا، أنا بسمة جمعة</h1>
+                    <h1 data-lang="en">Hello, I'm Basma Jumaa</h1>
+                    <div class="animated-text-container">
+                        <h2 class="animated-text">
+                            <span data-lang="ar">أنا </span>
+                            <span data-lang="en">I am </span>
+                            <span class="typed-text" data-lang="ar">مبرمجة ويب</span>
+                            <span class="typed-text" data-lang="en">Web Developer</span>
+                        </h2>
+                    </div>
+                    <p data-lang="ar">
+                        مطورة ويب احترافية متخصصة في إنشاء تجارب رقمية استثنائية. أجمع بين الإبداع البصري والأداء الفني لتقديم حلول ويب مبتكرة وعملية. أؤمن بأن كل مشروع هو قصة فريدة تستحق أن تُروى بأسلوب مميز.
+                    </p>
+                    <p data-lang="en">
+                        A professional web developer specializing in creating exceptional digital experiences. I combine visual creativity with technical performance to deliver innovative and practical web solutions. I believe every project is a unique story worth telling in a distinctive way.
+                    </p>
+                    <div style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap;">
+                        <a href="#portfolio" class="btn" data-lang="ar">استعرض أعمالي</a>
+                        <a href="#portfolio" class="btn" data-lang="en">View My Work</a>
+                        <a href="#contact" class="btn btn-outline" data-lang="ar">تواصل معي</a>
+                        <a href="#contact" class="btn btn-outline" data-lang="en">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+            <div class="profile-image-container">
+                <img src="img/profile.jpeg" alt="بسمة جمعة | Basma Jumaa" class="profile-image">
+            </div>
+        </div>
+        
+        <!-- عناصر عائمة للتأثيرات -->
+        <div class="floating-element" style="top: 20%; right: 10%; width: 40px; height: 40px; background: var(--primary-color);"></div>
+        <div class="floating-element" style="bottom: 30%; left: 5%; width: 30px; height: 30px; background: var(--accent-color);"></div>
+        <div class="floating-element" style="top: 15%; left: 15%; width: 25px; height: 25px;"></div>
+    </section>
+
+    <!-- قسم نبذة عني -->
+    <section class="section" id="about">
+        <h2 class="section-title" data-lang="ar">نبذة عني</h2>
+        <h2 class="section-title" data-lang="en">About Me</h2>
+        <div class="about-section">
+            <div class="about-content">
+                <div>
+                    <h3 data-lang="ar">من أنا؟</h3>
+                    <h3 data-lang="en">Who am I?</h3>
+                    <p data-lang="ar">أنا بسمة جمعة، مبرمجة ويب محترفة مع أكثر من 5 سنوات من الخبرة في تطوير وتصميم مواقع الويب والتطبيقات. تخرجت من كلية الحاسوب وتكنولوجيا المعلومات بمرتبة الشرف.</p>
+                    <p data-lang="en">I'm Basma Jumaa, a professional web developer with over 5 years of experience in developing and designing websites and applications. I graduated with honors from the College of Computer and Information Technology.</p>
+                    <p data-lang="ar">أتخصص في إنشاء حلول ويب مبتكرة تجمع بين الجمال البصري والأداء الفائق. لدي شغف كبير بتجربة المستخدم والتفاصيل الدقيقة التي تجعل كل موقع أو تطبيق فريدًا من نوعه.</p>
+                    <p data-lang="en">I specialize in creating innovative web solutions that combine visual beauty with superior performance. I have a great passion for user experience and the small details that make each website or application unique.</p>
+                    <p data-lang="ar">أعمل دائمًا على مواكبة أحدث التقنيات وأفضل الممارسات في مجال تطوير الويب لضمان تقديم حلول عالية الجودة تلبي توقعات العملاء وتتجاوزها.</p>
+                    <p data-lang="en">I always keep up with the latest technologies and best practices in web development to ensure delivering high-quality solutions that meet and exceed customer expectations.</p>
+                    
+                    <div class="skills-highlight">
+                        <span class="skill-tag">HTML5 & CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag" data-lang="ar">تصميم UI/UX</span>
+                        <span class="skill-tag" data-lang="en">UI/UX Design</span>
+                        <span class="skill-tag" data-lang="ar">تصميم متجاوب</span>
+                        <span class="skill-tag" data-lang="en">Responsive Design</span>
+                    </div>
+                </div>
+                <div>
+                    <h3 data-lang="ar">ماذا أفعل؟</h3>
+                    <h3 data-lang="en">What do I do?</h3>
+                    <p data-lang="ar">أقدم خدمات تطوير الويب الشاملة، بدءًا من تحليل المتطلبات وتصميم الواجهات، وصولاً إلى البرمجة والاختبار والنشر.</p>
+                    <p data-lang="en">I provide comprehensive web development services, starting from requirements analysis and interface design, through programming and testing, to deployment.</p>
+                    <p data-lang="ar">أعمل على مشاريع متنوعة تشمل:</p>
+                    <p data-lang="en">I work on diverse projects including:</p>
+                    <ul class="about-text" style="list-style-type: none; margin-top: 1rem; color: var(--text-color); opacity: 0.9;">
+                        <li style="margin-bottom: 0.8rem; padding-right: 1.5rem; position: relative;">
+                            <i class="fas fa-check-circle" style="color: var(--primary-color); position: absolute; right: 0;"></i>
+                            <span data-lang="ar">تطوير مواقع الشركات والمؤسسات</span>
+                            <span data-lang="en">Corporate and institutional website development</span>
+                        </li>
+                        <li style="margin-bottom: 0.8rem; padding-right: 1.5rem; position: relative;">
+                            <i class="fas fa-check-circle" style="color: var(--primary-color); position: absolute; right: 0;"></i>
+                            <span data-lang="ar">تصميم وتطوير متاجر إلكترونية متكاملة</span>
+                            <span data-lang="en">Design and development of integrated e-commerce stores</span>
+                        </li>
+                        <li style="margin-bottom: 0.8rem; padding-right: 1.5rem; position: relative;">
+                            <i class="fas fa-check-circle" style="color: var(--primary-color); position: absolute; right: 0;"></i>
+                            <span data-lang="ar">إنشاء تطبيقات ويب تفاعلية</span>
+                            <span data-lang="en">Creating interactive web applications</span>
+                        </li>
+                        <li style="margin-bottom: 0.8rem; padding-right: 1.5rem; position: relative;">
+                            <i class="fas fa-check-circle" style="color: var(--primary-color); position: absolute; right: 0;"></i>
+                            <span data-lang="ar">تحسين أداء وسرعة المواقع الحالية</span>
+                            <span data-lang="en">Improving performance and speed of existing websites</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم معرض الأعمال -->
+<section class="section" id="portfolio">
+    <h2 class="section-title" data-lang="ar">معرض أعمالي</h2>
+    <h2 class="section-title" data-lang="en">My Portfolio</h2>
+    
+    <div class="portfolio-grid">
+        <div class="portfolio-item" data-modal="modal-uiux">
+            <img src="img/iPhone 14 Pro Max – 1.png" alt="UI/UX Design" class="portfolio-img">
+            <div class="portfolio-info">
+                <h3 data-lang="ar">تصميم تجربة المستخدم UI/UX</h3>
+                <h3 data-lang="en">UI/UX Design</h3>
+                <p data-lang="ar">بناء واجهات تفاعلية ذكية</p>
+                <p data-lang="en">Building smart interactive interfaces</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-modal="modal-marketing">
+            <img src="img/social media.jpg" alt="Digital Marketing" class="portfolio-img">
+            <div class="portfolio-info">
+                <h3 data-lang="ar">التسويق والإعلانات الممولة</h3>
+                <h3 data-lang="en">Digital Marketing & Ads</h3>
+                <p data-lang="ar">إدارة الحملات وتحسين النتائج</p>
+                <p data-lang="en">Campaign management and optimization</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-modal="modal-web">
+            <img src="img/الرئيسية-01-18-2026_11_36_AM.png" alt="Web Development" class="portfolio-img">
+            <div class="portfolio-info">
+                <h3 data-lang="ar">تطوير المواقع</h3>
+                <h3 data-lang="en">Web Development</h3>
+                <p data-lang="ar">بناء منصات متكاملة ومتجاوبة</p>
+                <p data-lang="en">Building integrated web platforms</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-modal="modal-graphic">
+            <img src="img/منشور Instagram ازرق بسيط بمناسبة رمضان.png" alt="Graphic Design" class="portfolio-img">
+            <div class="portfolio-info">
+                <h3 data-lang="ar">التصميم الجرافيكي</h3>
+                <h3 data-lang="en">Graphic Design</h3>
+                <p data-lang="ar">هويات بصرية وتصاميم إبداعية</p>
+                <p data-lang="en">Visual identities and creative designs</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-modal="modal-cs">
+            <img src="img/customer.jpg" alt="Customer Service" class="portfolio-img">
+            <div class="portfolio-info">
+                <h3 data-lang="ar">خدمة العملاء</h3>
+                <h3 data-lang="en">Customer Service</h3>
+                <p data-lang="ar">إدارة العلاقات والدعم الاحترافي</p>
+                <p data-lang="en">Relationship management and support</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-modal="modal-data">
+            <img src="img/dataentry.png" alt="Data Entry" class="portfolio-img">
+            <div class="portfolio-info">
+                <h3 data-lang="ar">إدخال البيانات</h3>
+                <h3 data-lang="en">Data Entry</h3>
+                <p data-lang="ar">تنظيم وإدارة البيانات بدقة</p>
+                <p data-lang="en">Precise data management</p>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 3rem;">
+        <a href="رابط_مجلد_الدرايف_هنا" target="_blank" class="btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px;">
+            <i class="fab fa-google-drive"></i>
+            <span data-lang="ar">عرض كافة الأعمال والمستندات على Google Drive</span>
+            <span data-lang="en">View All Portfolio on Google Drive</span>
+        </a>
+    </div>
+</section>
+
+<div class="modal-overlay" id="modal-uiux">
+    <div class="modal">
+        <button class="close-modal"><i class="fas fa-times"></i></button>
+        <div style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap;">
+            <img src="img/iPhone 14 Pro Max – 1.png" alt="UI/UX Detail" style="width: 20%; border-radius: 10px; object-fit: cover;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="ar">تصميم UI/UX</h3>
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="en">UI/UX Design</h3>
+                <p data-lang="ar">بناء تجارب مستخدم تركز على السهولة والجمالية البصرية.</p>
+                <p data-lang="en">Building user experiences focused on ease and visual aesthetics.</p>
+                <div class="modal-tech">
+                    <span class="tech-tag">Figma</span> <span class="tech-tag">Prototyping</span> <span class="tech-tag">XD</span>
+                </div>
+            </div>
+        </div>
+        <div>
+            <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;" data-lang="ar">تفاصيل إضافية:</h4>
+            <p data-lang="ar">عملت مع العديد من العملاء في ليبيا عبر منصتي خمسات ومستقل لتصميم واجهات تطبيقات موبايل مبتكرة، مع التركيز على تحسين رحلة المستخدم واختبار النماذج الأولية قبل التطوير.</p>
+            <p data-lang="en">Worked with various Libyan clients via freelance platforms to design innovative mobile UI, focusing on user journeys and prototyping.</p>
+        </div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modal-marketing">
+    <div class="modal">
+        <button class="close-modal"><i class="fas fa-times"></i></button>
+        <div style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap;">
+            <img src="img/social media.jpg" alt="Marketing Detail" style="width: 20%; border-radius: 10px; object-fit: cover;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="ar">التسويق والإعلانات</h3>
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="en">Marketing & Ads</h3>
+                <p data-lang="ar">إدارة الحملات الممولة وتحليل البيانات لرفع معدل المبيعات.</p>
+                <p data-lang="en">Managing paid campaigns and data analysis to boost sales.</p>
+                <div class="modal-tech">
+                    <span class="tech-tag">Facebook Ads</span> <span class="tech-tag">Google Ads</span> <span class="tech-tag">Strategy</span>
+                </div>
+            </div>
+        </div>
+        <div>
+            <p data-lang="ar">تضمنت خبرتي العمل مع شركة سعودية في وضع خطط تسويقية ناجحة وإدارة الإعلانات الممولة على السوشيال ميديا، مما ساهم في زيادة المبيعات بنسبة ملحوظة وتوسيع قاعدة العملاء.</p>
+            <p data-lang="en">Experience includes working with a Saudi firm to develop successful marketing plans and manage paid social media ads, leading to significant sales growth.</p>
+        </div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modal-web">
+    <div class="modal">
+        <button class="close-modal"><i class="fas fa-times"></i></button>
+        <div style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap;">
+            <img src="img/الرئيسية-01-18-2026_11_36_AM.png" alt="Web Detail" style="width: 20%; border-radius: 10px; object-fit: cover;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="ar">تطوير المواقع</h3>
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="en">Web Development</h3>
+                <p data-lang="ar">تصميم وبرمجة مواقع متجاوبة وعصرية.</p>
+                <p data-lang="en">Designing and programming modern responsive websites.</p>
+                <div class="modal-tech">
+                    <span class="tech-tag">HTML</span> <span class="tech-tag">JavaScript</span> <span class="tech-tag">CSS</span>
+                </div>
+            </div>
+        </div>
+        <div>
+            <p data-lang="ar">أحد أهم مشاريعي كان تطوير الموقع الإلكتروني لبلدية خان يونس، حيث عملت على تحسين الأداء البرمجي وتسهيل واجهة الاستخدام لضمان تقديم الخدمات للمواطنين بأفضل صورة.</p>
+            <p data-lang="en">Key project: Developed the Khan Younis Municipality website, optimizing performance and UI for better citizen service delivery.</p>
+        </div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modal-graphic">
+    <div class="modal">
+        <button class="close-modal"><i class="fas fa-times"></i></button>
+        <div style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap;">
+            <img src="img/منشور Instagram ازرق بسيط بمناسبة رمضان.png" alt="Graphic Detail" style="width: 20%; border-radius: 10px; object-fit: cover;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="ar">التصميم الجرافيكي</h3>
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="en">Graphic Design</h3>
+                <p data-lang="ar">صناعة هويات بصرية متكاملة وشعارات إبداعية.</p>
+                <p data-lang="en">Crafting integrated visual identities and creative logos.</p>
+                <div class="modal-tech">
+                    <span class="tech-tag">Photoshop</span> <span class="tech-tag">Illustrator</span> <span class="tech-tag">Branding</span>
+                </div>
+            </div>
+        </div>
+        <div>
+            <p data-lang="ar">عملت مع شركة مصرية ومع بلدية خان يونس على إنتاج تصاميم جرافيكية احترافية، شملت الشعارات، البوسترات الإعلانية، وتطوير الهويات البصرية الكاملة للمؤسسات.</p>
+            <p data-lang="en">Worked with an Egyptian firm and Khan Younis Municipality on professional designs including logos, posters, and full branding.</p>
+        </div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modal-cs">
+    <div class="modal">
+        <button class="close-modal"><i class="fas fa-times"></i></button>
+        <div style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap;">
+            <img src="img/customer.jpg" alt="CS Detail" style="width: 20%; border-radius: 10px; object-fit: cover;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="ar">خدمة العملاء</h3>
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="en">Customer Service</h3>
+                <p data-lang="ar">إدارة احترافية للتواصل وحل مشكلات العملاء.</p>
+                <p data-lang="en">Professional communication and problem-solving.</p>
+                <div class="modal-tech">
+                    <span class="tech-tag">CRM</span> <span class="tech-tag">Soft Skills</span> <span class="tech-tag">Communication</span>
+                </div>
+            </div>
+        </div>
+        <div>
+            <p data-lang="ar">خبرة في إدارة خدمة العملاء لشركة سعودية، حيث قمت بتحسين تجربة العميل وتقديم الدعم الفني السريع، مما عزز من ولاء العملاء للعلامة التجارية.</p>
+            <p data-lang="en">Experience in managing CS for a Saudi company, enhancing user experience and providing fast support to boost brand loyalty.</p>
+        </div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modal-data">
+    <div class="modal">
+        <button class="close-modal"><i class="fas fa-times"></i></button>
+        <div style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap;">
+            <img src="img/dataentry.png" alt="Data Entry Detail" style="width: 20%; border-radius: 10px; object-fit: cover;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="ar">إدخال البيانات</h3>
+                <h3 style="font-size: 2rem; color: var(--primary-color);" data-lang="en">Data Entry</h3>
+                <p data-lang="ar">إدارة وتنظيم البيانات الكبيرة بدقة عالية.</p>
+                <p data-lang="en">Managing and organizing big data with high accuracy.</p>
+                <div class="modal-tech">
+                    <span class="tech-tag">Excel</span> <span class="tech-tag">Google Sheets</span> <span class="tech-tag">Archiving</span>
+                </div>
+            </div>
+        </div>
+        <div>
+            <p data-lang="ar">أمتلك مهارات متقدمة في التعامل مع جداول البيانات، التدقيق، وتنظيم الملفات السحابية لضمان سهولة الوصول للمعلومات ودقة النتائج.</p>
+            <p data-lang="en">Advanced skills in spreadsheets, auditing, and organizing cloud files to ensure data accuracy and easy access.</p>
+        </div>
+    </div>
+</div>
+    <!-- قسم المهارات -->
+    <section class="section" id="skills">
+        <h2 class="section-title" data-lang="ar">مهاراتي</h2>
+        <h2 class="section-title" data-lang="en">My Skills</h2>
+        <div class="skills-container">
+            <!-- مهارة 1 -->
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span class="skill-name" data-lang="ar">تطوير الواجهات الأمامية</span>
+                    <span class="skill-name" data-lang="en">Frontend Development</span>
+                    <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="95"></div>
+                </div>
+            </div>
+            
+            <!-- مهارة 2 -->
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span class="skill-name" data-lang="ar">تصميم تجربة المستخدم</span>
+                    <span class="skill-name" data-lang="en">User Experience Design</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="90"></div>
+                </div>
+            </div>
+            
+            <!-- مهارة 3 -->
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span class="skill-name" data-lang="ar">التسويق الإلكتروني</span>
+                    <span class="skill-name" data-lang="en">Marketing</span>
+                    <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="88"></div>
+                </div>
+            </div>
+            
+            <!-- مهارة 4 -->
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span class="skill-name" data-lang="ar">تصميم جرافيك ديزاين</span>
+                    <span class="skill-name" data-lang="en">Graphic Design</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="85"></div>
+                </div>
+            </div>
+            
+            <!-- مهارة 5 -->
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span class="skill-name" data-lang="ar">تحسين محركات البحث</span>
+                    <span class="skill-name" data-lang="en">Search Engine Optimization</span>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="80"></div>
+                </div>
+            </div>
+            
+            <!-- مهارة 6 -->
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span class="skill-name" data-lang="ar">التطوير المتجاوب</span>
+                    <span class="skill-name" data-lang="en">Responsive Development</span>
+                    <span class="skill-percent">98%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="98"></div>
+                </div>
+            </div>
+                 
+            <!-- مهارة 7 -->
+               <div class="skill-item">
+                <div class="skill-info">
+                    <span class="skill-name" data-lang="ar">خدمة الرد على العملاء</span>
+                    <span class="skill-name" data-lang="en">Professional communication and problem-solving.</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="90"></div>
+                </div>
+            </div>
+
+             <!-- مهارة 8 -->
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span class="skill-name" data-lang="ar">إدخال البيانات</span>
+                    <span class="skill-name" data-lang="en">Data Entry</span>
+                    <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="95"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم العملاء -->
+    <section class="section" id="clients">
+        <div class="clients-section">
+            <div class="clients-header">
+                <h3 data-lang="ar">العملاء الذين اشتغلت معهم</h3>
+                <h3 data-lang="en">Saudi Laundry Sector (Marketing & Customer Service)</h3>
+                <p data-lang="ar">خلال مسيرتي المهنية، كان لي شرف العمل مع مجموعة مميزة من العملاء الذين وثقوا بي وبقدراتي لتطوير مشاريعهم الرقمية. إليكم بعض من هذه الشراكات الناجحة:</p>
+                <p data-lang="en">Integrated Marketing & Customer Success: Developed and executed strategic marketing campaigns alongside professional customer service management. This contributed to strengthening the brand presence in the Saudi market and significantly increasing customer retention and loyalty through streamlined communication.</p>
+            </div>
+            
+            <div class="clients-grid">
+                <!-- عميل 1 -->
+                <div class="client-item">
+                    <div class="client-logo">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h4 data-lang="ar">شركة مغاسل سعودية (التسويق وخدمة العملاء)</h4>
+                    <h4 data-lang="en">Saudi Laundry Sector (Marketing & Customer Service)</h4>
+                    <p data-lang="ar">استراتيجيات تسويقية وتجربة عميل متميزة: بناء خطة تسويقية متكاملة مع إدارة قنوات خدمة العملاء، مما ساهم في تعزيز الهوية البصرية للشركة في السوق السعودي ورفع معدل رضا الولاء لدى العملاء من خلال استجابة سريعة واحترافية.</p>
+                    <p data-lang="en">Integrated Marketing & Customer Success: Developed and executed strategic marketing campaigns alongside professional customer service management. This contributed to strengthening the brand presence in the Saudi market and significantly increasing customer retention and loyalty through streamlined communication.</p>
+                </div>
+                
+                <!-- عميل 2 -->
+                <div class="client-item">
+                    <div class="client-logo">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h4 data-lang="ar">بلدية خان يونس (التصميم الجرافيكي وتطوير الويب)</h4>
+                    <h4 data-lang="en">Khan Younis Municipality (Graphic Design & Web Development)</h4>
+                    <p data-lang="ar">تطوير الواجهة الرقمية والهوية البصرية: تصميم وإخراج المواد الجرافيكية الرسمية للبلدية، بالإضافة إلى تطوير الموقع الإلكتروني وتحديثه ليكون منصة خدمية سهلة الوصول للمواطنين، مما عزز من كفاءة التواصل الرقمي وتقديم الخدمات البلدية إلكترونياً.</p>
+                    <p data-lang="en">Digital Transformation & Visual Identity: Spearheaded the graphic design for official municipal materials and led the development of the official website. The project focused on enhancing the user experience (UX) for citizens, making digital services more accessible and improving the efficiency of public communication.</p>
+                </div>
+                
+                <!-- عميل 3 -->
+                <div class="client-item">
+                    <div class="client-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4 data-lang="ar">مشاريع "خمسات ومستقل" (تصميم واجهات تطبيقات الموبايل UI/UX)</h4>
+                    <h4 data-lang="en">Freelance Projects - Khamsat & Mostaql (UI/UX Mobile Design)</h4>
+                    <p data-lang="ar">هندسة تجربة المستخدم لتطبيقات ذكية (ليبيا): العمل مع عملاء من ليبيا على تصميم واجهات تطبيقات موبايل (UI/UX) تركز على سهولة التصفح وسلاسة الاستخدام، مع تحويل الأفكار التقنية المعقدة إلى نماذج تفاعلية جذابة تضمن أعلى مستويات التفاعل من قبل المستخدم النهائي.</p>
+                    <p data-lang="en">Mobile User Experience Engineering (Libya): Partnered with various Libyan clients to design high-fidelity UI/UX for mobile applications. Focused on transforming complex business requirements into intuitive, user-friendly interfaces that maximize user engagement and ensure seamless navigation.</p>
+                </div>
+                
+                <!-- عميل 4 -->
+                <div class="client-item">
+                    <div class="client-logo">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h4 data-lang="ar">شركة مصرية (التصميم الجرافيكي)</h4>
+                    <h4 data-lang="en">Egyptian Creative Agency (Graphic Design)</h4>
+                    <p data-lang="ar">حلول بصرية إبداعية للهوية التجارية: تنفيذ تصاميم جرافيكية مبتكرة لشركة مصرية، شملت الحملات الإعلانية والمواد الدعائية، مع التركيز على مواءمة التصاميم مع الثقافة البصرية للجمهور المستهدف لزيادة التأثير البصري وجذب الانتباه للعلامة التجارية.</p>
+                    <p data-lang="en">Creative Visual Solutions: Delivered innovative graphic design assets for a leading Egyptian firm, including advertising campaigns and promotional materials. Ensured all visual content was culturally aligned with the target audience to boost brand impact and market reach.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <section class="section" id="contact">
+        <h2 class="section-title" data-lang="ar">كيفية التواصل معي</h2>
+        <h2 class="section-title" data-lang="en">How to Contact Me</h2>
+        <div class="contact-section">
+            <div class="contact-container">
+                <!-- ايميل -->
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4 data-lang="ar">البريد الإلكتروني</h4>
+                    <h4 data-lang="en">Email</h4>
+                    <p data-lang="ar">للاستفسارات والتعاون المهني</p>
+                    <p data-lang="en">For inquiries and professional collaboration</p>
+                    <a href="mailto:basma.jumaa@example.com" class="contact-link">basmaibjumaa@gmail.com</a>
+                </div>
+                
+                <!-- واتساب -->
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h4 data-lang="ar">واتساب</h4>
+                    <h4 data-lang="en">WhatsApp</h4>
+                    <p data-lang="ar">للتواصل السريع والمباشر</p>
+                    <p data-lang="en">For quick and direct communication</p>
+                    <a href="https://wa.me/0595725774" target="_blank" class="contact-link">+972 59-572-5774</a>
+                </div>
+                
+                <!-- مكالمة -->
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h4 data-lang="ar">مكالمة هاتفية</h4>
+                    <h4 data-lang="en">Phone Call</h4>
+                    <p data-lang="ar">للمناقشات والمشاورات</p>
+                    <p data-lang="en">For discussions and consultations</p>
+                    <a href="tel:+972 59-572-5774" class="contact-link">0599615935</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <h2 style="font-size: 2.2rem; margin-bottom: 1.2rem;" data-lang="ar">لنعمل معًا</h2>
+        <h2 style="font-size: 2.2rem; margin-bottom: 1.2rem;" data-lang="en">Let's Work Together</h2>
+        <p style="max-width: 600px; margin: 0 auto 1.5rem; color: var(--text-color); opacity: 0.9;" data-lang="ar">
+            هل لديك مشروع رائع في ذهنك؟ دعنا نناقشه معًا ونحوله إلى واقع ملموس. أنا هنا لمساعدتك في تحقيق رؤيتك الرقمية.
+        </p>
+        <p style="max-width: 600px; margin: 0 auto 1.5rem; color: var(--text-color); opacity: 0.9;" data-lang="en">
+            Do you have a great project in mind? Let's discuss it together and turn it into a tangible reality. I'm here to help you achieve your digital vision.
+        </p>
+        
+        <div class="social-links">
+            <!-- <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a> -->
+            <a href="https://x.com/BasmaJuma2003" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="https://github.com/basmaibjumaa-creator/Khan-Younis-Municipality" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="https://www.behance.net/basmajuma" class="social-link"><i class="fab fa-behance"></i></a>
+            <a href="https://www.instagram.com/ba7173127/" class="social-link"><i class="fab fa-instagram"></i></a>
+        </div>
+        
+        <p style="margin-top: 2rem; color: var(--text-color); opacity: 0.7;">
+            © 2023 <span data-lang="ar">جميع الحقوق محفوظة | بسمة جمعة - مبرمجة ويب احترافية</span>
+            <span data-lang="en">All rights reserved | Basma Jumaa - Professional Web Developer</span>
+        </p>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <!-- مودال المشروع 1 -->
+    <div class="modal-overlay" id="modal1">
+        <div class="modal">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <div style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap;">
+                <img src="img/iPhone 14 Pro Max – 2.png" alt="مشروع موقع تجارة إلكترونية | E-commerce Platform Project" style="width: 20%; border-radius: 10px; object-fit: cover;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--primary-color);" data-lang="ar">منصة تجارة إلكترونية</h3>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--primary-color);" data-lang="en">E-commerce Platform</h3>
+                    <p style="color: var(--text-color); opacity: 0.9; margin-bottom: 1.5rem;" data-lang="ar">منصة متكاملة للتجارة الإلكترونية مع نظام دفع آمن وإدارة مخزون متقدمة</p>
+                    <p style="color: var(--text-color); opacity: 0.9; margin-bottom: 1.5rem;" data-lang="en">An integrated e-commerce platform with secure payment system and advanced inventory management</p>
+                    <div class="modal-tech">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Stripe</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;" data-lang="ar">تفاصيل المشروع</h4>
+                <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;" data-lang="en">Project Details</h4>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8;" data-lang="ar">
+                    تم تطوير منصة تجارة إلكترونية متكاملة لعميل في قطاع الأزياء. يتضمن النظام واجهة مستخدم تفاعلية مع تصفية متقدمة للمنتجات، نظام تقييم وآراء العملاء، متجر افتراضي، وتكامل مع أنظمة الدفع الإلكتروني. تم بناء النظام باستخدام أحدث التقنيات لضمان الأداء العالي والأمان.
+                </p>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8;" data-lang="en">
+                    Developed a complete e-commerce platform for a client in the fashion industry. The system includes an interactive user interface with advanced product filtering, customer rating and review system, virtual store, and integration with electronic payment systems. The system was built using the latest technologies to ensure high performance and security.
+                </p>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8; margin-top: 1rem;" data-lang="ar">
+                    نتائج المشروع: زيادة المبيعات بنسبة 40% وتحسين تجربة المستخدم بشكل ملحوظ.
+                </p>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8; margin-top: 1rem;" data-lang="en">
+                    Project Results: 40% increase in sales and significant improvement in user experience.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- مودال المشروع 2 -->
+    <div class="modal-overlay" id="modal2">
+        <div class="modal">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <div style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap;">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="مشروع تطبيق إدارة أعمال | Business Management App Project" style="width: 300px; border-radius: 10px; object-fit: cover;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--primary-color);" data-lang="ar">تطبيق إدارة الأعمال</h3>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--primary-color);" data-lang="en">Business Management App</h3>
+                    <p style="color: var(--text-color); opacity: 0.9; margin-bottom: 1.5rem;" data-lang="ar">تطبيق ويب لإدارة المشاريع والمهام مع لوحة تحكم تفاعلية وإعداد تقارير متقدمة</p>
+                    <p style="color: var(--text-color); opacity: 0.9; margin-bottom: 1.5rem;" data-lang="en">Web application for project and task management with interactive dashboard and advanced reporting</p>
+                    <div class="modal-tech">
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">Laravel</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Chart.js</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;" data-lang="ar">تفاصيل المشروع</h4>
+                <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;" data-lang="en">Project Details</h4>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8;" data-lang="ar">
+                    تطبيق ويب لإدارة الأعمال والمشاريع تم تطويره لشركة استشارات. يتضمن النظام إدارة المهام، تتبع الوقت، إنشاء الفواتير، وإعداد التقارير الإحصائية. يحتوي التطبيق على لوحة تحكم تفاعلية مع رسوم بيانية حية لعرض الأداء والمقاييس المهمة.
+                </p>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8;" data-lang="en">
+                    A web application for business and project management developed for a consulting company. The system includes task management, time tracking, invoice generation, and statistical reporting. The application features an interactive dashboard with live charts to display performance and important metrics.
+                </p>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8; margin-top: 1rem;" data-lang="ar">
+                    نتائج المشروع: تحسين إنتاجية الفريق بنسبة 35% وتقليل الوقت المستغرق في المهام الإدارية.
+                </p>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8; margin-top: 1rem;" data-lang="en">
+                    Project Results: 35% improvement in team productivity and reduction in time spent on administrative tasks.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- مودال المشروع 3 -->
+    <div class="modal-overlay" id="modal3">
+        <div class="modal">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <div style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap;">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="مشروع موقع عقارات | Real Estate Website Project" style="width: 300px; border-radius: 10px; object-fit: cover;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--primary-color);" data-lang="ar">موقع عقارات متقدم</h3>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--primary-color);" data-lang="en">Advanced Real Estate Website</h3>
+                    <p style="color: var(--text-color); opacity: 0.9; margin-bottom: 1.5rem;" data-lang="ar">منصة لعرض العقارات مع خريطة تفاعلية ونظام حجز مواعيد</p>
+                    <p style="color: var(--text-color); opacity: 0.9; margin-bottom: 1.5rem;" data-lang="en">Platform for property listings with interactive map and appointment booking system</p>
+                    <div class="modal-tech">
+                        <span class="tech-tag">Angular</span>
+                        <span class="tech-tag">Express.js</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Google Maps API</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;" data-lang="ar">تفاصيل المشروع</h4>
+                <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;" data-lang="en">Project Details</h4>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8;" data-lang="ar">
+                    منصة عقارية متقدمة تم تطويرها لشركة عقارات كبرى. تتضمن المنصة نظام بحث متقدم مع فلاتر معقدة، خرائط تفاعلية لعرض موقع العقارات، نظام حجز مواعيد للزيارات، وميزة المقارنة بين العقارات. كما تحتوي على لوحة تحكم للمسوقين وإدارة المحتوى.
+                </p>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8;" data-lang="en">
+                    An advanced real estate platform developed for a major real estate company. The platform includes an advanced search system with complex filters, interactive maps to display property locations, appointment booking system for visits, and property comparison feature. It also contains a dashboard for marketers and content management.
+                </p>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8; margin-top: 1rem;" data-lang="ar">
+                    نتائج المشروع: زيادة عدد الزيارات بنسبة 60% وتحويل الزوار إلى عملاء محتملين بنسبة 25%.
+                </p>
+                <p style="color: var(--text-color); opacity: 0.9; line-height: 1.8; margin-top: 1rem;" data-lang="en">
+                    Project Results: 60% increase in website visits and 25% conversion of visitors into potential clients.
+                </p>
+            </div>
+        </div>
+    </div>
+   <script src="js.js"></script>
+</body>
+</html>
